@@ -1,0 +1,6 @@
+{
+  "required": true,
+  "package": "${mod.pckg}.mixin",
+  "compatibilityLevel": "JAVA_${mod.java}",
+  "mixins": ${mod.mxns}
+}

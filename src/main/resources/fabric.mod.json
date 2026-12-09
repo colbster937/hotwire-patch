@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod.iden}",
+  "name": "${mod.iden}",
+  "version": "${mod.vers}",
+  "environment": "client",
+  "mixins": [ "${mod.iden}.mixins.json" ],
+  "depends": { "hotwire": ">=${mod.hotw}" }
+}
